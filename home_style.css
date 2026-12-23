@@ -110,6 +110,7 @@ header {
     align-items: center;
     position: relative;
     height: auto;
+    margin-bottom: 50px;
 }
 
 aside {
@@ -212,6 +213,7 @@ footer {
     cursor: pointer;
     box-shadow: none;
     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    margin-bottom: 10px;
 }
 
 .button:active {
